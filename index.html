@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My  Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!--LOADER-->
+<div id="loader">
+  <h1>Selamat Datang di Portfolio Saya</h1>
+</div>
+
+<!--SCROLL BAR-->
+<div class="scroll-bar"></div>
+
+<!--CURSOR GLOW-->
+<div class="cursor-glow"></div>
+
+<!-- NAVBAR -->
+<!-- BRAND (KIRI - TIDAK STICKY) -->
+<div class="nav-left-fixed">
+  <div class="brand">&lt;/ADTYA&gt;</div>
+  <div class="tagline">digital creator & builder</div>
+</div>
+
+<!-- NAV (KANAN - FLOATING) -->
+<nav class="navbar">
+  <div class="nav-right">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#testimonial">Testimoni</a>
+    <button id="theme-toggle">🌙</button>
+    <a href="#contact">Contact</a>
+
+    <div class="nav-indicator"></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="bg-blur"></div>
+
+  <div class="content">
+    <span class="tag">Newbie Digital Developer</span>
+
+    <h1 class="reveal" data-anim="left" style="transition-delay: 3s;">
+      Halo, saya <br>
+      <span>Aditya Pratama</span>
+    </h1>
+
+    <h2 class="dynamic-text reveal" data-anim="up" style="transition-delay: 3.1s;">
+  Saya seorang <span id="typing"></span>
+</h2>
+
+<p class="desc reveal" data-anim="up" style="transition-delay: 3.2s;">
+  Saya membantu bisnis meningkatkan penjualan melalui website modern dan interaktif.
+</p>
+
+    <div class="buttons reveal" data-anim="right" style="transition-delay: 3.2s;">
+      <a href="#projects" class="btn primary">View Projects -></a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+
+    <div class="hero-stats">
+  <div class="stat">
+    <h3 data-target="5">0</h3>
+    <p>Learning Journey</p>
+  </div>
+  <div class="stat">
+    <h3 data-target="13">0</h3>
+    <p>Projects Built</p>
+  </div>
+  <div class="stat">
+    <h3 data-target="9">0</h3>
+    <p>Skills Growing</p>
+  </div>
+</div>
+
+    <div class="socials">
+
+  <a href="https://instagram.com/atmin_adt" target="_blank" data-name="Instagram">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+  </a>
+
+  <a href="https://github.com/username" target="_blank" data-name="GitHub">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">
+  </a>
+
+  <a href="https://linkedin.com/in/username" target="_blank" data-name="LinkedIn">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+  </a>
+
+  <a href="https://wa.me/6281262355630" target="_blank" data-name="WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+  </a>
+
+</div>
+
+  </div>
+
+   <div class="image-card reveal" data-anim="up">
+    <img src="foto-saya.jpeg" alt="Foto Aditya">
+  </div>
+</section>
+
+<!--ABOUT-->
+<section id="about" class="about">
+
+  <div class="about-header">
+    <span class="overview">Overview</span>
+    <h2>About The Developer</h2>
+  </div>
+
+  <div class="about-grid">
+
+  <!-- LEFT TOP -->
+  <div class="card who">
+  <div class="card-title">
+    <span class="icon-wrap icon-purple">
+      <i data-lucide="user"></i>
+    </span>
+    <h3>Who Am I?</h3>
+  </div>
+  <p>Halo! Saya Aditya, seorang Vibe Coding yang berbasis di Indonesia. Saya memiliki passion dalam menciptakan antarmuka digital yang tidak hanya fungsional tetapi juga memanjakan mata. Dengan latar belakang pelajar SMA, saya mampu menjembatani logika kode dan estetika desain dengan menggunakan dan memanfaatkan fitur dari AI.</p>
+</div>
+
+  <!-- RIGHT TOP KIRI -->
+  <div class="card stat-card">
+  <i data-lucide="bar-chart" class="stat-icon"></i>
+
+  <h3>5+</h3>
+  <p>Learning Journey</p>
+
+  <h3>13+</h3>
+  <p>Projects Built</p>
+</div>
+
+  <!-- RIGHT TOP KANAN -->
+  <div class="card focus">
+  <h3>Current Focus</h3>
+  <p>Deep diving into Web3 & AI Integration.</p>
+
+  <div class="tags">
+    <span>Solidity</span>
+    <span>OpenAI</span>
+    <span>Figma</span>
+  </div>
+
+  <i data-lucide="sparkles" class="focus-bg-icon"></i>
+</div>
+
+  <!-- LEFT BOTTOM -->
+  <div class="card base">
+  <h3>Base Station</h3>
+  <p class="location">Jakarta, Indonesia (GMT+7)</p>
+
+  <p class="status online">
+    <span class="dot"></span>
+    Online Website Hosting
+  </p>
+  <span class="icon-wrap icon-green base-icon">
+    <i data-lucide="globe"></i>
+  </span>
+</div>
+
+  <!-- RIGHT BOTTOM -->
+  <div class="card stack-card">
+    <h3>Core Stack</h3>
+    <div class="stack">
+      <span class="tag react"><i data-lucide="code"></i> React</span>
+      <span class="tag css"><i data-lucide="palette"></i> CSS</span>
+      <span class="tag node"><i data-lucide="server"></i> Node.js</span>
+      <span class="tag js"><i data-lucide="file-code"></i> JS</span>
+    </div>
+  </div>
+
+</div>
+
+</div>
+</section>
+
+<!--SKILLS-->
+<section id="skills" class="skills">
+
+  <div class="skills-header">
+    <span>TECH STACK</span>
+    <h2>Tools & Workflow</h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-card react" data-skill="React JS">
+      <i data-lucide="code"></i>
+      <h3>React JS</h3>
+      <p>Frontend Library</p>
+    </div>
+
+    <div class="skill-card tailwind" data-skill="Tailwind CSS">
+      <i data-lucide="wind"></i>
+      <h3>Tailwind CSS</h3>
+      <p>Utility-first CSS</p>
+    </div>
+
+    <div class="skill-card js" data-skill="JavaScript">
+      <i data-lucide="file-code"></i>
+      <h3>JavaScript</h3>
+      <p>Core Language</p>
+    </div>
+
+    <div class="skill-card node" data-skill="Node JS">
+      <i data-lucide="server"></i>
+      <h3>Node JS</h3>
+      <p>Backend Runtime</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- POPUP -->
+<div class="skill-popup" id="skillPopup">
+  <div class="popup-content">
+
+    <button class="popup-close" id="popupClose">✕</button>
+
+    <div class="popup-header">
+      <span id="popupIcon"></span>
+      <h3 id="popupTitle"></h3>
+    </div>
+
+    <p id="popupDesc">
+      Ini detail skill lu (nanti bisa lu isi sendiri)
+    </p>
+    <ul class="popup-points">
+      <li>Component-based architecture</li>
+      <li>Reusable code structure</li>
+      <li>Performance optimization</li>
+    </ul>
+    <ul id="popupList"></ul>
+    <span id="popupLevel"></span>
+
+  </div>
+</div>
+
+<!-- PROJECT POPUP -->
+<div class="project-popup" id="projectPopup">
+  <div class="popup-content">
+
+    <button class="popup-close" id="projectClose">✕</button>
+
+    <h3 id="projectTitle"></h3>
+
+    <div class="popup-preview">
+      <img id="projectImage" class="popup-image">
+    </div>
+
+    <p id="projectDesc"></p>
+    <p class="project-cta">
+      Ingin website seperti ini? Hubungi saya sekarang.
+    </p>
+
+    <div id="projectTech"></div>
+
+    <div class="popup-actions">
+      <a id="projectLive" target="_blank" class="btn primary">Live Demo</a>
+      <a id="projectGithub" target="_blank" class="btn secondary">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+
+  <h2 class="reveal" data-anim="up">My Projects</h2>
+
+  <div class="project-grid">
+
+  <div class="card project-card" data-project="0">
+    <img src="images/project1.jpg" class="project-img">
+    <h3>Website Restaurant</h3>
+    <p>UI premium untuk bisnis kuliner</p>
+  </div>
+
+  <div class="card project-card" data-project="1">
+    <img src="images/project2.jpg" class="project-img">
+    <h3>Landing Page</h3>
+    <p>High conversion landing page</p>
+  </div>
+
+  <div class="card project-card" data-project="2">
+    <img src="images/project3.jpg" class="project-img">
+    <h3>Portfolio Design</h3>
+    <p>Clean & modern portfolio</p>
+  </div>
+
+</div>
+
+  <div id="project-detail"></div>
+  
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimonial" class="testimonial">
+
+  <div class="testimonial-container">
+
+    <!-- LEFT (DISPLAY) -->
+    <div class="testimonial-left">
+      <div class="column column-up" id="col1"></div>
+      <div class="column column-down" id="col2"></div>
+    </div>
+
+    <!-- RIGHT (FORM) -->
+    <div class="testimonial-right">
+
+  <span class="testi-label">TESTIMONIAL</span>
+
+  <h3>Bagikan Pengalaman Anda</h3>
+
+  <!-- LIVE PREVIEW -->
+  <div class="live-preview">
+    <div class="preview-header">LIVE PREVIEW</div>
+
+    <div class="preview-card">
+      <div class="stars" id="previewStars">★★★★★</div>
+      <p id="previewMsg">"Pesan akan muncul di sini..."</p>
+
+      <div class="preview-user">
+        <div class="avatar"></div>
+        <div>
+          <h4 id="previewName">Nama</h4>
+          <span id="previewRole">User</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-row">
+    <input type="text" id="testiName" placeholder="Nama">
+    <input type="text" id="testiRole" placeholder="Role / Pekerjaan">
+  </div>
+
+  <div class="rating-input">
+    <span data-rate="1">★</span>
+    <span data-rate="2">★</span>
+    <span data-rate="3">★</span>
+    <span data-rate="4">★</span>
+    <span data-rate="5">★</span>
+  </div>
+
+  <textarea id="testiMsg" placeholder="Tuliskan pengalaman anda..."></textarea>
+
+  <button onclick="addTestimonial()" class="send-btn">
+    Kirim Ulasan
+  <span class="send-icon">✈️</span>
+  </button>
+
+ </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+  <!-- HEADER -->
+  <div class="contact-header">
+    <span class="overview">Hubungi Saya</span>
+    <h2>Let's Connect</h2>
+  </div>
+
+  <div class="contact-container">
+
+    <!-- LEFT -->
+    <div class="contact-left">
+
+      <!-- EMAIL -->
+      <div class="card contact-card email-card" onclick="copyEmail()">
+        <i data-lucide="mail"></i>
+        <p>Email Saya</p>
+        <h4 id="emailText">padityapratama39@gmail.com</h4>
+        <span class="copied">Klik untuk copy</span>
+      </div>
+
+      <!-- LOCATION -->
+      <div class="card contact-card">
+        <i data-lucide="map-pin"></i>
+        <p>Base Location</p>
+        <h4>Banyuwangi, Indonesia</h4>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="contact-socials">
+        <a href="https://instagram.com/atmin_adt" target="_blank" class="card social-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="5"></circle>
+            <circle cx="17" cy="7" r="1.5"></circle>
+          </svg>
+        </a>
+
+        <a href="https://wa.me/6281262355630" target="_blank" class="card social-card">
+          <i data-lucide="message-circle"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="contact-right card">
+
+      <div class="contact-title">
+        <i data-lucide="send"></i>
+        <h3>Kirim Pesan</h3>
+      </div>
+
+      <div class="form-row">
+        <input type="text" id="nama" placeholder="Nama">
+        <input type="email" id="email" placeholder="Email Address">
+      </div>
+
+      <select id="project">
+        <option>Pilih Project</option>
+        <option>Website</option>
+        <option>Landing Page</option>
+        <option>UI Design</option>
+      </select>
+
+      <textarea id="pesan" placeholder="Ceritakan kebutuhan project kamu..."></textarea>
+
+      <button class="btn primary" onclick="kirimWA()">Send Message →</button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
